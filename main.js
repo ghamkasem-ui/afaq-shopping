@@ -83,6 +83,9 @@ form.addEventListener("submit", (event) => {
   }
 
   if (!valid) return;
+      const webhookUrl = 'https://hook.eu1.make.com/6u01kmpra21ahtiqy1syitltk76qaatm';
+    fetch(`${webhookUrl}?name=${encodeURIComponent(name + ' (' + email + ')')}&message=${encodeURIComponent(message)}`, { mode: 'no-cors' });
+
 
   form.reset();
   status.classList.add("success");
